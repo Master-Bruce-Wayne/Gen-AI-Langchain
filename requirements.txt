@@ -4,6 +4,7 @@ langchain-huggingface
 transformers
 accelerate
 sentencepiece
+sentence-transformers
 dotenv
 
 streamlit
