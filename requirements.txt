@@ -6,5 +6,6 @@ accelerate
 sentencepiece
 sentence-transformers
 dotenv
+pydantic
 
 streamlit
